@@ -1,0 +1,148 @@
+{
+  "projectType": "general",
+  "projectName": "Microsoft PowerToys",
+  "projectDescription": "A collection of utilities that supercharge productivity and customization on Windows",
+  "theme": "aspen",
+  "primaryColor": "#0078D4",
+  "lightColor": "#50E6FF",
+  "darkColor": "#0063B1",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "installation",
+              "quickstart"
+            ]
+          },
+          {
+            "group": "Utilities",
+            "pages": [
+              "utilities/overview",
+              "utilities/advanced-paste",
+              "utilities/always-on-top",
+              "utilities/awake",
+              "utilities/color-picker",
+              "utilities/command-not-found",
+              "utilities/command-palette",
+              "utilities/crop-and-lock",
+              "utilities/environment-variables",
+              "utilities/fancyzones",
+              "utilities/file-explorer-addons",
+              "utilities/file-locksmith",
+              "utilities/hosts-file-editor",
+              "utilities/image-resizer",
+              "utilities/keyboard-manager",
+              "utilities/light-switch",
+              "utilities/mouse-utilities",
+              "utilities/mouse-without-borders",
+              "utilities/new-plus",
+              "utilities/peek",
+              "utilities/powerrename",
+              "utilities/powertoys-run",
+              "utilities/quick-accent",
+              "utilities/registry-preview",
+              "utilities/screen-ruler",
+              "utilities/shortcut-guide",
+              "utilities/text-extractor",
+              "utilities/workspaces",
+              "utilities/zoomit"
+            ]
+          },
+          {
+            "group": "Configuration",
+            "pages": [
+              "configuration/general-settings",
+              "configuration/keyboard-shortcuts",
+              "configuration/group-policy"
+            ]
+          },
+          {
+            "group": "Advanced",
+            "pages": [
+              "advanced/command-line-interface",
+              "advanced/telemetry-privacy",
+              "advanced/troubleshooting"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Development",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "development/overview",
+              "development/building",
+              "development/contributing"
+            ]
+          },
+          {
+            "group": "Architecture",
+            "pages": [
+              "development/architecture/overview",
+              "development/architecture/runner",
+              "development/architecture/settings",
+              "development/architecture/module-interface"
+            ]
+          },
+          {
+            "group": "Guides",
+            "pages": [
+              "development/guides/coding-guidelines",
+              "development/guides/coding-style",
+              "development/guides/testing",
+              "development/guides/logging",
+              "development/guides/creating-modules"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Advanced Paste - Enhanced clipboard with AI-powered transformations",
+    "FancyZones - Custom window layouts and zone-based window management",
+    "PowerToys Run - Quick launcher and application search",
+    "PowerRename - Bulk file renaming with regex support",
+    "Color Picker - System-wide color selection tool",
+    "Keyboard Manager - Remap keys and create custom shortcuts",
+    "Image Resizer - Batch image resizing from context menu",
+    "File Locksmith - Identify processes locking files",
+    "Peek - Quick file preview without opening applications",
+    "Mouse Utilities - Enhanced mouse pointer and functionality",
+    "Command Palette - Command-driven Windows navigation",
+    "Workspaces - Save and restore window layouts",
+    "Registry Preview - Preview registry file changes",
+    "Hosts File Editor - Manage Windows hosts file",
+    "Screen Ruler - Measure screen pixels and elements",
+    "Text Extractor - OCR-based text extraction from images",
+    "Quick Accent - Insert accented characters easily",
+    "Shortcut Guide - Display Windows keyboard shortcuts",
+    "Always on Top - Pin windows above others",
+    "Awake - Keep PC awake without changing power settings",
+    "Light Switch - Toggle between light and dark themes",
+    "Mouse Without Borders - Control multiple PCs with one mouse/keyboard",
+    "Environment Variables - Edit environment variables easily",
+    "Crop and Lock - Screenshot and lock cropped window regions",
+    "ZoomIt - Screen zoom and annotation tool"
+  ],
+  "publicApiSurface": [
+    "PowerToys Runner (PowerToys.exe) - Main application launcher",
+    "PowerToys Settings UI - Configuration interface",
+    "FancyZones CLI - Command-line layout management",
+    "File Locksmith CLI - Command-line file lock queries",
+    "Image Resizer CLI - Command-line image resizing",
+    "Awake CLI - Command-line sleep prevention",
+    "Module Interface - Standard DLL interface for utilities",
+    "IPC/Named Pipes - Inter-process communication",
+    "Settings API - JSON-based settings management",
+    "Telemetry API - Optional diagnostic data collection",
+    "GPO/ADMX Templates - Group Policy support"
+  ]
+}
